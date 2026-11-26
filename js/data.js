@@ -12908,6 +12908,836 @@ const gameData = {
         "correct": true
       }
     ]
+  },
+  "seasons": {
+    "title": "Seasons & Weather",
+    "emoji": "🍂",
+    "bgImage": "linear-gradient(135deg, #1a3a52 0%, #2d6a4f 100%)",
+    "matching": [
+      {
+        "word": "Spring",
+        "emoji": "🌸",
+        "pt": "Primavera"
+      },
+      {
+        "word": "Summer",
+        "emoji": "☀️",
+        "pt": "Verão"
+      },
+      {
+        "word": "Autumn",
+        "emoji": "🍂",
+        "pt": "Outono"
+      },
+      {
+        "word": "Winter",
+        "emoji": "❄️",
+        "pt": "Inverno"
+      },
+      {
+        "word": "Sunshine",
+        "emoji": "🌞",
+        "pt": "Luz do sol"
+      },
+      {
+        "word": "Raincoat",
+        "emoji": "🧥",
+        "pt": "Capa de chuva"
+      },
+      {
+        "word": "Umbrella",
+        "emoji": "☂️",
+        "pt": "Guarda-chuva"
+      },
+      {
+        "word": "Snowflake",
+        "emoji": "🌨️",
+        "pt": "Floco de neve"
+      },
+      {
+        "word": "Breeze",
+        "emoji": "🍃",
+        "pt": "Brisa"
+      },
+      {
+        "word": "Thunder",
+        "emoji": "⚡",
+        "pt": "Trovão"
+      },
+      {
+        "word": "Scarf",
+        "emoji": "🧣",
+        "pt": "Cachecol"
+      },
+      {
+        "word": "Rainbow",
+        "emoji": "🌈",
+        "pt": "Arco-íris"
+      }
+    ],
+    "spelling": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter",
+      "sunshine",
+      "raincoat",
+      "umbrella",
+      "snowflake",
+      "breeze",
+      "thunder",
+      "scarf",
+      "rainbow"
+    ],
+    "garden": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter",
+      "umbrella",
+      "raincoat",
+      "snowflake",
+      "rainbow"
+    ],
+    "fetch": [
+      {
+        "id": "spring",
+        "name": "Spring",
+        "emoji": "🌸",
+        "correct": true
+      },
+      {
+        "id": "summer",
+        "name": "Summer",
+        "emoji": "☀️",
+        "correct": true
+      },
+      {
+        "id": "autumn",
+        "name": "Autumn",
+        "emoji": "🍂",
+        "correct": true
+      },
+      {
+        "id": "winter",
+        "name": "Winter",
+        "emoji": "❄️",
+        "correct": true
+      },
+      {
+        "id": "umbrella",
+        "name": "Umbrella",
+        "emoji": "☂️",
+        "correct": true
+      },
+      {
+        "id": "rainbow",
+        "name": "Rainbow",
+        "emoji": "🌈",
+        "correct": true
+      },
+      {
+        "id": "keyboard",
+        "name": "Keyboard",
+        "emoji": "⌨️",
+        "correct": false
+      },
+      {
+        "id": "pizza",
+        "name": "Pizza",
+        "emoji": "🍕",
+        "correct": false
+      }
+    ],
+    "story": [
+      {
+        "text": "Hi Laís! Yesterday, the weather changed so fast. Did you see the rainbow?"
+      },
+      {
+        "text": "Yes, Nala! First it rained, and then the sunshine appeared in the sky."
+      },
+      {
+        "text": "Spring brings warm days and colorful flowers. Which season do you like most?"
+      },
+      {
+        "text": "I love summer because we could swim in the pool and eat ice cream!"
+      },
+      {
+        "text": "True! Last summer, we played at the beach every weekend."
+      },
+      {
+        "text": "In autumn, a cool breeze blows and orange leaves fall from the trees."
+      },
+      {
+        "text": "Yes! And when winter arrives, the nights feel very cold."
+      },
+      {
+        "text": "You should wear a warm scarf and a coat on cold days, Nala."
+      },
+      {
+        "text": "Good idea! Would you like a hot chocolate with me on a rainy afternoon?"
+      },
+      {
+        "text": "I would love that! We could watch a movie while we hear the thunder outside."
+      }
+    ],
+    "sentence": [
+      {
+        "words": [
+          "In",
+          "winter",
+          "you",
+          "should",
+          "wear",
+          "a",
+          "warm",
+          "scarf"
+        ],
+        "translation": "No inverno você deveria usar um cachecol quente"
+      },
+      {
+        "words": [
+          "Yesterday",
+          "it",
+          "rained",
+          "so",
+          "I",
+          "used",
+          "my",
+          "umbrella"
+        ],
+        "translation": "Ontem choveu, então eu usei meu guarda-chuva"
+      },
+      {
+        "words": [
+          "Would",
+          "you",
+          "like",
+          "to",
+          "visit",
+          "the",
+          "beach",
+          "in",
+          "summer?"
+        ],
+        "translation": "Você gostaria de visitar a praia no verão?"
+      },
+      {
+        "words": [
+          "In",
+          "autumn",
+          "dry",
+          "leaves",
+          "fall",
+          "from",
+          "the",
+          "trees"
+        ],
+        "translation": "No outono folhas secas caem das árvores"
+      },
+      {
+        "words": [
+          "We",
+          "could",
+          "see",
+          "a",
+          "bright",
+          "rainbow",
+          "after",
+          "the",
+          "rain"
+        ],
+        "translation": "Nós pudemos ver um arco-íris brilhante depois da chuva"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which season comes after winter and brings many flowers?",
+        "options": [
+          "Summer",
+          "Spring",
+          "Autumn",
+          "Winter"
+        ],
+        "correct": 1,
+        "explanation": "Spring comes after winter and brings colorful flowers!",
+        "nalaMsg": "Flowers everywhere! 🌸"
+      },
+      {
+        "question": "What should you take when it rains outside?",
+        "options": [
+          "Sunglasses",
+          "An umbrella",
+          "Ice cream",
+          "A swimsuit"
+        ],
+        "correct": 1,
+        "explanation": "You should take an umbrella or a raincoat when it rains!",
+        "nalaMsg": "Stay dry! ☂️"
+      },
+      {
+        "question": "Yesterday the weather was very cold. What did people wear?",
+        "options": [
+          "Warm scarves",
+          "Flip-flops",
+          "Shorts",
+          "Swimsuits"
+        ],
+        "correct": 0,
+        "explanation": "On very cold days, people wore warm scarves and coats!",
+        "nalaMsg": "Cozy and warm! 🧣"
+      },
+      {
+        "question": "In which season do orange and brown leaves fall from the trees?",
+        "options": [
+          "Summer",
+          "Spring",
+          "Autumn",
+          "January"
+        ],
+        "correct": 2,
+        "explanation": "In autumn, leaves change color and fall from trees!",
+        "nalaMsg": "Crunchy leaves! 🍂"
+      },
+      {
+        "question": "We heard loud thunder and saw lightning. What kind of weather was it?",
+        "options": [
+          "A storm",
+          "A heatwave",
+          "A dry breeze",
+          "A sunny morning"
+        ],
+        "correct": 0,
+        "explanation": "Thunder and lightning happen during a storm!",
+        "nalaMsg": "What a loud sound! ⚡"
+      },
+      {
+        "question": "When do we usually see a rainbow in the sky?",
+        "options": [
+          "Only at midnight",
+          "After rain and sunshine",
+          "Inside a dark cave",
+          "Under the snow"
+        ],
+        "correct": 1,
+        "explanation": "A rainbow appears when sunshine hits raindrops in the sky!",
+        "nalaMsg": "Seven colors! 🌈"
+      },
+      {
+        "question": "Could you build a snowman in hot summer weather?",
+        "options": [
+          "Yes, on the sand",
+          "No, snow melts in the heat",
+          "Yes, with leaves",
+          "Only with a raincoat"
+        ],
+        "correct": 1,
+        "explanation": "No! You need cold winter snow to build a snowman.",
+        "nalaMsg": "Winter fun! ❄️"
+      }
+    ],
+    "truefalse": [
+      {
+        "statement": "In summer, the days are usually longer and warmer.",
+        "translation": "No verão, os dias geralmente são mais longos e quentes.",
+        "isTrue": true,
+        "explanation": "Yes! Summer brings warm sunshine and long days."
+      },
+      {
+        "statement": "You should wear a heavy winter coat on a hot summer beach.",
+        "translation": "Você deveria usar um casaco pesado de inverno em uma praia quente de verão.",
+        "isTrue": false,
+        "explanation": "No! You should wear light clothes on a hot beach."
+      },
+      {
+        "statement": "Last autumn, the trees lost many yellow and orange leaves.",
+        "translation": "No outono passado, as árvores perderam muitas folhas amarelas e laranjas.",
+        "isTrue": true,
+        "explanation": "Yes! Leaves change color and fall in autumn."
+      },
+      {
+        "statement": "A gentle breeze feels much stronger and louder than thunder.",
+        "translation": "Uma brisa suave parece muito mais forte e barulhenta do que um trovão.",
+        "isTrue": false,
+        "explanation": "No! A breeze is a light wind, while thunder is very loud."
+      },
+      {
+        "statement": "A raincoat protects your clothes when it rains.",
+        "translation": "Uma capa de chuva protege suas roupas quando chove.",
+        "isTrue": true,
+        "explanation": "Yes! Raincoats keep you dry in the rain."
+      },
+      {
+        "statement": "Snowflakes fall from the sky during very hot weather.",
+        "translation": "Flocos de neve caem do céu durante um clima muito quente.",
+        "isTrue": false,
+        "explanation": "No! Snowflakes only fall when it is very cold."
+      },
+      {
+        "statement": "People could see a rainbow when the sun shines after the rain.",
+        "translation": "As pessoas puderam ver um arco-íris quando o sol brilha depois da chuva.",
+        "isTrue": true,
+        "explanation": "Yes! Sunlight and rain create rainbows together."
+      }
+    ],
+    "speaking": [
+      {
+        "question": "What is your favorite season of the year?",
+        "translation": "Qual é a sua estação favorita do ano?",
+        "starter": "My favorite season is...",
+        "nalaTip": "Think about the weather you like! 🍂"
+      },
+      {
+        "question": "What did you do on the last rainy day?",
+        "translation": "O que você fez no último dia chuvoso?",
+        "starter": "On the last rainy day, I...",
+        "nalaTip": "Use the simple past, like stayed or watched! ☔"
+      },
+      {
+        "question": "What should someone wear in winter?",
+        "translation": "O que alguém deveria vestir no inverno?",
+        "starter": "In winter, someone should wear...",
+        "nalaTip": "Coat, scarf, or boots! 🧣"
+      },
+      {
+        "question": "Would you prefer a snowy winter or a sunny summer?",
+        "translation": "Você preferiria um inverno com neve ou um verão ensolarado?",
+        "starter": "I would prefer...",
+        "nalaTip": "Tell me why you would choose it! ☀️❄️"
+      },
+      {
+        "question": "What could we do outdoors on a warm spring day?",
+        "translation": "O que nós poderíamos fazer ao ar livre em um dia quente de primavera?",
+        "starter": "We could...",
+        "nalaTip": "Maybe a picnic or a walk in the park! 🌸"
+      },
+      {
+        "question": "How was the weather yesterday in your city?",
+        "translation": "Como estava o tempo ontem na sua cidade?",
+        "starter": "Yesterday, the weather was...",
+        "nalaTip": "Was it sunny, windy, or rainy? 🌤️"
+      },
+      {
+        "question": "What do you like to drink when it is cold?",
+        "translation": "O que você gosta de beber quando está frio?",
+        "starter": "When it is cold, I like to drink...",
+        "nalaTip": "Hot chocolate or tea? ☕"
+      }
+    ]
+  },
+  "holidays": {
+    "title": "Holidays & Celebrations",
+    "emoji": "🎉",
+    "bgImage": "linear-gradient(135deg, #3b1c5a 0%, #7b2cbf 100%)",
+    "matching": [
+      {
+        "word": "Birthday",
+        "emoji": "🎂",
+        "pt": "Aniversário"
+      },
+      {
+        "word": "Christmas",
+        "emoji": "🎄",
+        "pt": "Natal"
+      },
+      {
+        "word": "Easter",
+        "emoji": "🐰",
+        "pt": "Páscoa"
+      },
+      {
+        "word": "Halloween",
+        "emoji": "🎃",
+        "pt": "Dia das Bruxas"
+      },
+      {
+        "word": "Carnival",
+        "emoji": "🎭",
+        "pt": "Carnaval"
+      },
+      {
+        "word": "Fireworks",
+        "emoji": "🎆",
+        "pt": "Fogos de artifício"
+      },
+      {
+        "word": "Present",
+        "emoji": "🎁",
+        "pt": "Presente"
+      },
+      {
+        "word": "Costume",
+        "emoji": "🧙",
+        "pt": "Fantasia"
+      },
+      {
+        "word": "Candle",
+        "emoji": "🕯️",
+        "pt": "Vela"
+      },
+      {
+        "word": "Balloon",
+        "emoji": "🎈",
+        "pt": "Balão"
+      },
+      {
+        "word": "Parade",
+        "emoji": "🥁",
+        "pt": "Desfile"
+      },
+      {
+        "word": "Invitation",
+        "emoji": "💌",
+        "pt": "Convite"
+      }
+    ],
+    "spelling": [
+      "birthday",
+      "christmas",
+      "easter",
+      "halloween",
+      "carnival",
+      "fireworks",
+      "present",
+      "costume",
+      "candle",
+      "balloon",
+      "parade",
+      "invitation"
+    ],
+    "garden": [
+      "birthday",
+      "christmas",
+      "easter",
+      "halloween",
+      "fireworks",
+      "present",
+      "costume",
+      "balloon"
+    ],
+    "fetch": [
+      {
+        "id": "birthday",
+        "name": "Birthday",
+        "emoji": "🎂",
+        "correct": true
+      },
+      {
+        "id": "christmas",
+        "name": "Christmas",
+        "emoji": "🎄",
+        "correct": true
+      },
+      {
+        "id": "present",
+        "name": "Present",
+        "emoji": "🎁",
+        "correct": true
+      },
+      {
+        "id": "fireworks",
+        "name": "Fireworks",
+        "emoji": "🎆",
+        "correct": true
+      },
+      {
+        "id": "balloon",
+        "name": "Balloon",
+        "emoji": "🎈",
+        "correct": true
+      },
+      {
+        "id": "halloween",
+        "name": "Halloween",
+        "emoji": "🎃",
+        "correct": true
+      },
+      {
+        "id": "broccoli",
+        "name": "Broccoli",
+        "emoji": "🥦",
+        "correct": false
+      },
+      {
+        "id": "hammer",
+        "name": "Hammer",
+        "emoji": "🔨",
+        "correct": false
+      }
+    ],
+    "story": [
+      {
+        "text": "Hi Laís! Last weekend, I went to a wonderful birthday party!"
+      },
+      {
+        "text": "That sounds fun, Nala! Did they have colorful balloons and a big cake?"
+      },
+      {
+        "text": "Yes! My friend blew out twelve candles and opened every present."
+      },
+      {
+        "text": "I love holidays and celebrations! In February, Brazil celebrates Carnival with music and parades."
+      },
+      {
+        "text": "People wear bright costumes and dance in the streets. I also like Easter!"
+      },
+      {
+        "text": "Me too! Last Easter, my family hid chocolate eggs in the garden and I found five."
+      },
+      {
+        "text": "What about Halloween? Would you like to dress up as a witch or a superhero?"
+      },
+      {
+        "text": "I would choose a superhero! And we could ask our neighbors for candy."
+      },
+      {
+        "text": "On New Year's Eve, we always watch bright fireworks in the night sky."
+      },
+      {
+        "text": "Yes! And for Christmas, we should send a nice card and spend time with family."
+      }
+    ],
+    "sentence": [
+      {
+        "words": [
+          "Last",
+          "year",
+          "we",
+          "watched",
+          "bright",
+          "fireworks",
+          "at",
+          "midnight"
+        ],
+        "translation": "No ano passado nós assistimos fogos de artifício brilhantes à meia-noite"
+      },
+      {
+        "words": [
+          "She",
+          "opened",
+          "a",
+          "special",
+          "present",
+          "on",
+          "her",
+          "birthday"
+        ],
+        "translation": "Ela abriu um presente especial no aniversário dela"
+      },
+      {
+        "words": [
+          "You",
+          "should",
+          "write",
+          "an",
+          "invitation",
+          "for",
+          "your",
+          "party"
+        ],
+        "translation": "Você deveria escrever um convite para a sua festa"
+      },
+      {
+        "words": [
+          "Would",
+          "you",
+          "wear",
+          "a",
+          "funny",
+          "costume",
+          "for",
+          "Halloween?"
+        ],
+        "translation": "Você usaria uma fantasia engraçada para o Halloween?"
+      },
+      {
+        "words": [
+          "We",
+          "could",
+          "decorate",
+          "the",
+          "Christmas",
+          "tree",
+          "together",
+          "today"
+        ],
+        "translation": "Nós poderíamos decorar a árvore de Natal juntos hoje"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which holiday takes place on December 25th?",
+        "options": [
+          "Easter",
+          "Halloween",
+          "Christmas",
+          "Carnival"
+        ],
+        "correct": 2,
+        "explanation": "Christmas takes place on December 25th!",
+        "nalaMsg": "Ho ho ho! 🎄"
+      },
+      {
+        "question": "What do you blow out on top of a birthday cake?",
+        "options": [
+          "Balloons",
+          "Candles",
+          "Presents",
+          "Invitations"
+        ],
+        "correct": 1,
+        "explanation": "You blow out candles on a birthday cake and make a wish!",
+        "nalaMsg": "Make a wish! 🕯️"
+      },
+      {
+        "question": "What did children look for in the garden on Easter?",
+        "options": [
+          "Chocolate eggs",
+          "Snowflakes",
+          "Fireworks",
+          "Raincoats"
+        ],
+        "correct": 0,
+        "explanation": "On Easter, children look for hidden chocolate eggs!",
+        "nalaMsg": "Yummy chocolate! 🐰"
+      },
+      {
+        "question": "On Halloween, what do people usually wear to parties?",
+        "options": [
+          "School uniforms",
+          "Spooky costumes",
+          "Swimsuits",
+          "Pajamas only"
+        ],
+        "correct": 1,
+        "explanation": "People wear spooky or funny costumes on Halloween!",
+        "nalaMsg": "Trick or treat! 🎃"
+      },
+      {
+        "question": "What lights up the sky at midnight on New Year's Eve?",
+        "options": [
+          "Fireworks",
+          "Balloons",
+          "Candles",
+          "Parades"
+        ],
+        "correct": 0,
+        "explanation": "Bright fireworks light up the sky on New Year's Eve!",
+        "nalaMsg": "Happy New Year! 🎆"
+      },
+      {
+        "question": "If you organize a party, what should you send to your friends first?",
+        "options": [
+          "A homework",
+          "An invitation",
+          "A snowstorm",
+          "A toothbrush"
+        ],
+        "correct": 1,
+        "explanation": "You should send an invitation so your friends know the date and place!",
+        "nalaMsg": "Party time! 💌"
+      },
+      {
+        "question": "Which Brazilian holiday features big street parades and colorful costumes?",
+        "options": [
+          "Thanksgiving",
+          "Carnival",
+          "Halloween",
+          "Winter"
+        ],
+        "correct": 1,
+        "explanation": "Carnival features colorful costumes, samba, and street parades!",
+        "nalaMsg": "Let's dance! 🎭"
+      }
+    ],
+    "truefalse": [
+      {
+        "statement": "People usually give presents to friends on their birthdays.",
+        "translation": "As pessoas geralmente dão presentes aos amigos nos aniversários deles.",
+        "isTrue": true,
+        "explanation": "Yes! Presents and cards make birthdays special."
+      },
+      {
+        "statement": "Christmas always happens in the middle of July.",
+        "translation": "O Natal sempre acontece no meio de julho.",
+        "isTrue": false,
+        "explanation": "No! Christmas is on December 25th."
+      },
+      {
+        "statement": "Last Carnival, many people danced in colorful parades.",
+        "translation": "No último Carnaval, muitas pessoas dançaram em desfiles coloridos.",
+        "isTrue": true,
+        "explanation": "Yes! Parades are a big part of Carnival."
+      },
+      {
+        "statement": "You should light fireworks inside your bedroom.",
+        "translation": "Você deveria acender fogos de artifício dentro do seu quarto.",
+        "isTrue": false,
+        "explanation": "No! Fireworks are only safe outdoors with adults."
+      },
+      {
+        "statement": "On Halloween, children often ask neighbors for candy.",
+        "translation": "No Halloween, as crianças frequentemente pedem doces aos vizinhos.",
+        "isTrue": true,
+        "explanation": "Yes! Trick-or-treating is a famous Halloween tradition."
+      },
+      {
+        "statement": "A birthday invitation tells guests when and where the party happens.",
+        "translation": "Um convite de aniversário diz aos convidados quando e onde a festa acontece.",
+        "isTrue": true,
+        "explanation": "Yes! Every good invitation has the date, time, and address."
+      },
+      {
+        "statement": "Easter eggs usually grow on tall pine trees in winter.",
+        "translation": "Ovos de Páscoa geralmente crescem em pinheiros altos no inverno.",
+        "isTrue": false,
+        "explanation": "No! Chocolate Easter eggs are treats we share at Easter."
+      }
+    ],
+    "speaking": [
+      {
+        "question": "What is your favorite holiday of the year?",
+        "translation": "Qual é a sua data comemorativa favorita do ano?",
+        "starter": "My favorite holiday is...",
+        "nalaTip": "Christmas, Carnival, or your birthday? 🎉"
+      },
+      {
+        "question": "How did you celebrate your last birthday?",
+        "translation": "Como você comemorou o seu último aniversário?",
+        "starter": "On my last birthday, I...",
+        "nalaTip": "Use the simple past: had, ate, invited! 🎂"
+      },
+      {
+        "question": "What costume would you wear to a Halloween party?",
+        "translation": "Qual fantasia você usaria em uma festa de Halloween?",
+        "starter": "I would wear...",
+        "nalaTip": "A witch, a vampire, or a hero? 🧙"
+      },
+      {
+        "question": "What should we buy for a friend's birthday?",
+        "translation": "O que nós deveríamos comprar para o aniversário de um amigo?",
+        "starter": "We should buy...",
+        "nalaTip": "A book, a game, or a cool gift? 🎁"
+      },
+      {
+        "question": "Could you describe a typical Christmas dinner in your home?",
+        "translation": "Você poderia descrever uma ceia típica de Natal na sua casa?",
+        "starter": "At Christmas, my family eats...",
+        "nalaTip": "Talk about the foods and people! 🎄"
+      },
+      {
+        "question": "Do you like watching fireworks on New Year's Eve?",
+        "translation": "Você gosta de assistir fogos de artifício no Réveillon?",
+        "starter": "Yes, I like...",
+        "nalaTip": "Tell me how they look in the sky! 🎆"
+      },
+      {
+        "question": "What games could we play at a birthday party?",
+        "translation": "Quais jogos nós poderíamos brincar em uma festa de aniversário?",
+        "starter": "At a party, we could play...",
+        "nalaTip": "Musical chairs or treasure hunt? 🎈"
+      }
+    ]
   }
 };
 
