@@ -340,13 +340,13 @@ const gameData = {
         "id": "black_cat",
         "name": "Black Cat",
         "emoji": "🐈‍⬛",
-        "correct": false
+        "correct": true
       },
       {
         "id": "white_cloud",
         "name": "White Cloud",
         "emoji": "☁️",
-        "correct": false
+        "correct": true
       },
       {
         "id": "purple_grape",
@@ -2526,7 +2526,7 @@ const gameData = {
       {
         "en": "Refresh",
         "pt": "Refrescar",
-        "emoji": "🚿"
+        "emoji": "💦"
       },
       {
         "en": "Fall asleep",
@@ -2641,8 +2641,8 @@ const gameData = {
       },
       {
         "word": "Refresh",
-        "emoji": "🚿",
-        "pt": "Atualizar"
+        "emoji": "💦",
+        "pt": "Refrescar"
       },
       {
         "word": "Fall asleep",
@@ -2958,7 +2958,7 @@ const gameData = {
       {
         "id": "bath",
         "name": "Refresh",
-        "emoji": "🛀",
+        "emoji": "💦",
         "correct": true
       },
       {
@@ -4678,7 +4678,7 @@ const gameData = {
       },
       {
         "word": "Feet",
-        "emoji": "👟",
+        "emoji": "👣",
         "pt": "Pés"
       }
     ],
@@ -6436,7 +6436,7 @@ const gameData = {
       {
         "en": "Eraser",
         "pt": "Borracha",
-        "emoji": "🧼"
+        "emoji": "🧽"
       },
       {
         "en": "Notebook",
@@ -6571,7 +6571,7 @@ const gameData = {
       },
       {
         "word": "Eraser",
-        "emoji": "🧼",
+        "emoji": "🧽",
         "pt": "Borracha"
       },
       {
@@ -6821,7 +6821,7 @@ const gameData = {
       {
         "id": "eraser",
         "name": "Eraser",
-        "emoji": "🧼",
+        "emoji": "🧽",
         "correct": true
       },
       {
@@ -7421,7 +7421,7 @@ const gameData = {
       },
       {
         "word": "Cartoon",
-        "emoji": "🎨",
+        "emoji": "🎞️",
         "pt": "Desenho"
       },
       {
@@ -10572,7 +10572,7 @@ const gameData = {
       },
       {
         "word": "Ingredient",
-        "emoji": "🥣",
+        "emoji": "🥚",
         "pt": "Ingrediente"
       },
       {
@@ -10597,7 +10597,7 @@ const gameData = {
       },
       {
         "word": "Mixture",
-        "emoji": "🌪️",
+        "emoji": "🥣",
         "pt": "Mistura"
       },
       {
@@ -10606,9 +10606,9 @@ const gameData = {
         "pt": "Massa"
       },
       {
-        "word": "Whisk",
-        "emoji": "🥚",
-        "pt": "Batedor"
+        "word": "Butter",
+        "emoji": "🧈",
+        "pt": "Manteiga"
       },
       {
         "word": "Sprinkle",
@@ -10672,7 +10672,7 @@ const gameData = {
       "measure",
       "mixture",
       "dough",
-      "whisk",
+      "butter",
       "sprinkle",
       "delicious",
       "melt"
@@ -10853,9 +10853,9 @@ const gameData = {
         "correct": true
       },
       {
-        "id": "whisk",
-        "name": "Whisk",
-        "emoji": "🥚",
+        "id": "butter",
+        "name": "Butter",
+        "emoji": "🧈",
         "correct": true
       },
       {
@@ -12212,7 +12212,7 @@ const gameData = {
       },
       {
         "word": "Pattern",
-        "emoji": "🧩",
+        "emoji": "💠",
         "pt": "Estampa"
       },
       {
@@ -12601,9 +12601,9 @@ const gameData = {
         "pt": "Chapéu"
       },
       {
-        "word": "Skirt",
-        "emoji": "👗",
-        "pt": "Saia"
+        "word": "Gloves",
+        "emoji": "🧤",
+        "pt": "Luvas"
       },
       {
         "word": "Pants",
@@ -12687,7 +12687,7 @@ const gameData = {
       "shirt",
       "shoes",
       "hat",
-      "skirt",
+      "gloves",
       "pants",
       "jacket",
       "socks",
