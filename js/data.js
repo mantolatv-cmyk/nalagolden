@@ -13738,6 +13738,2079 @@ const gameData = {
         "nalaTip": "Musical chairs or treasure hunt? 🎈"
       }
     ]
+  },
+  "marine": {
+    "title": "Marine Animals",
+    "emoji": "🐬",
+    "bgImage": "linear-gradient(135deg, #0b3954 0%, #087e8b 100%)",
+    "matching": [
+      {
+        "word": "Dolphin",
+        "emoji": "🐬",
+        "pt": "Golfinho"
+      },
+      {
+        "word": "Whale",
+        "emoji": "🐳",
+        "pt": "Baleia"
+      },
+      {
+        "word": "Shark",
+        "emoji": "🦈",
+        "pt": "Tubarão"
+      },
+      {
+        "word": "Octopus",
+        "emoji": "🐙",
+        "pt": "Polvo"
+      },
+      {
+        "word": "Jellyfish",
+        "emoji": "🪼",
+        "pt": "Água-viva"
+      },
+      {
+        "word": "Starfish",
+        "emoji": "⭐",
+        "pt": "Estrela-do-mar"
+      },
+      {
+        "word": "Crab",
+        "emoji": "🦀",
+        "pt": "Caranguejo"
+      },
+      {
+        "word": "Lobster",
+        "emoji": "🦞",
+        "pt": "Lagosta"
+      },
+      {
+        "word": "Seahorse",
+        "emoji": "🐴",
+        "pt": "Cavalo-marinho"
+      },
+      {
+        "word": "Turtle",
+        "emoji": "🐢",
+        "pt": "Tartaruga marinha"
+      },
+      {
+        "word": "Coral",
+        "emoji": "🪸",
+        "pt": "Coral"
+      },
+      {
+        "word": "Seal",
+        "emoji": "🦭",
+        "pt": "Foca"
+      }
+    ],
+    "spelling": [
+      "dolphin",
+      "whale",
+      "shark",
+      "octopus",
+      "jellyfish",
+      "starfish",
+      "crab",
+      "lobster",
+      "seahorse",
+      "turtle",
+      "coral",
+      "seal"
+    ],
+    "garden": [
+      "dolphin",
+      "whale",
+      "shark",
+      "octopus",
+      "jellyfish",
+      "crab",
+      "turtle",
+      "seal"
+    ],
+    "fetch": [
+      {
+        "id": "dolphin",
+        "name": "Dolphin",
+        "emoji": "🐬",
+        "correct": true
+      },
+      {
+        "id": "whale",
+        "name": "Whale",
+        "emoji": "🐳",
+        "correct": true
+      },
+      {
+        "id": "octopus",
+        "name": "Octopus",
+        "emoji": "🐙",
+        "correct": true
+      },
+      {
+        "id": "shark",
+        "name": "Shark",
+        "emoji": "🦈",
+        "correct": true
+      },
+      {
+        "id": "crab",
+        "name": "Crab",
+        "emoji": "🦀",
+        "correct": true
+      },
+      {
+        "id": "turtle",
+        "name": "Turtle",
+        "emoji": "🐢",
+        "correct": true
+      },
+      {
+        "id": "giraffe",
+        "name": "Giraffe",
+        "emoji": "🦒",
+        "correct": false
+      },
+      {
+        "id": "sofa",
+        "name": "Sofa",
+        "emoji": "🛋️",
+        "correct": false
+      }
+    ],
+    "story": [
+      {
+        "text": "Hi Laís! Yesterday, I watched a great documentary about marine animals."
+      },
+      {
+        "text": "Really, Nala? Which ocean creature did you like most?"
+      },
+      {
+        "text": "I loved the dolphin! Dolphins swim fast and jump high above the waves."
+      },
+      {
+        "text": "They are very smart! Last year, my family visited an aquarium and saw a giant whale model."
+      },
+      {
+        "text": "Did you also see an octopus with eight long arms?"
+      },
+      {
+        "text": "Yes! The octopus hid behind a colorful coral reef."
+      },
+      {
+        "text": "You should never touch a jellyfish in the ocean because it stings!"
+      },
+      {
+        "text": "Good advice! I would like to see a sea turtle on a quiet beach one day."
+      },
+      {
+        "text": "We could take photos of crabs and starfish near the rocks too."
+      },
+      {
+        "text": "That would be an amazing ocean adventure!"
+      }
+    ],
+    "sentence": [
+      {
+        "words": [
+          "An",
+          "octopus",
+          "has",
+          "eight",
+          "arms",
+          "in",
+          "the",
+          "ocean"
+        ],
+        "translation": "Um polvo tem oito braços no oceano"
+      },
+      {
+        "words": [
+          "Yesterday",
+          "we",
+          "saw",
+          "a",
+          "friendly",
+          "dolphin",
+          "near",
+          "the",
+          "boat"
+        ],
+        "translation": "Ontem nós vimos um golfinho amigável perto do barco"
+      },
+      {
+        "words": [
+          "You",
+          "should",
+          "not",
+          "touch",
+          "a",
+          "jellyfish",
+          "in",
+          "the",
+          "sea"
+        ],
+        "translation": "Você não deveria tocar em uma água-viva no mar"
+      },
+      {
+        "words": [
+          "A",
+          "sea",
+          "turtle",
+          "swims",
+          "slowly",
+          "around",
+          "the",
+          "coral"
+        ],
+        "translation": "Uma tartaruga marinha nada devagar ao redor do coral"
+      },
+      {
+        "words": [
+          "Would",
+          "you",
+          "like",
+          "to",
+          "see",
+          "a",
+          "blue",
+          "whale?"
+        ],
+        "translation": "Você gostaria de ver uma baleia azul?"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which marine animal has eight long arms?",
+        "options": [
+          "A crab",
+          "An octopus",
+          "A seal",
+          "A shark"
+        ],
+        "correct": 1,
+        "explanation": "An octopus has eight arms and lives in the ocean!",
+        "nalaMsg": "Eight arms! 🐙"
+      },
+      {
+        "question": "Which animal is the largest mammal in the ocean?",
+        "options": [
+          "The blue whale",
+          "The seahorse",
+          "The starfish",
+          "The lobster"
+        ],
+        "correct": 0,
+        "explanation": "The blue whale is the largest animal on Earth!",
+        "nalaMsg": "So huge! 🐳"
+      },
+      {
+        "question": "Why should swimmers stay away from jellyfish?",
+        "options": [
+          "They bark loudly",
+          "They sting people",
+          "They fly in the sky",
+          "They eat shoes"
+        ],
+        "correct": 1,
+        "explanation": "Jellyfish sting with their tentacles, so you should stay away!",
+        "nalaMsg": "Be careful! 🪼"
+      },
+      {
+        "question": "Last week, a crab walked sideways on the sand. How do crabs walk?",
+        "options": [
+          "Backwards only",
+          "Sideways",
+          "Upside down",
+          "In the clouds"
+        ],
+        "correct": 1,
+        "explanation": "Crabs usually walk sideways on the sand!",
+        "nalaMsg": "Click-clack! 🦀"
+      },
+      {
+        "question": "Which small ocean fish has a head like a horse?",
+        "options": [
+          "A dolphin",
+          "A shark",
+          "A seahorse",
+          "A turtle"
+        ],
+        "correct": 2,
+        "explanation": "A seahorse looks a bit like a tiny horse in the sea!",
+        "nalaMsg": "Tiny and cute! 🐴"
+      },
+      {
+        "question": "What protects a sea turtle's body?",
+        "options": [
+          "A hard shell",
+          "A warm scarf",
+          "Big wings",
+          "Sharp horns"
+        ],
+        "correct": 0,
+        "explanation": "Sea turtles have a strong shell on their back!",
+        "nalaMsg": "Safe shell! 🐢"
+      },
+      {
+        "question": "Could a shark breathe out of the water for a whole day?",
+        "options": [
+          "Yes, on a tree",
+          "No, sharks need water",
+          "Yes, in a house",
+          "Only in winter"
+        ],
+        "correct": 1,
+        "explanation": "Sharks use gills and need ocean water to breathe.",
+        "nalaMsg": "Ocean life! 🦈"
+      }
+    ],
+    "truefalse": [
+      {
+        "statement": "Dolphins are smart animals that live in the sea.",
+        "translation": "Golfinhos são animais inteligentes que vivem no mar.",
+        "isTrue": true,
+        "explanation": "Yes! Dolphins live in oceans and are very intelligent."
+      },
+      {
+        "statement": "A starfish usually has two legs and two wings.",
+        "translation": "Uma estrela-do-mar geralmente tem duas pernas e duas asas.",
+        "isTrue": false,
+        "explanation": "No! Most starfish have five arms and no wings."
+      },
+      {
+        "statement": "Last summer, sea turtles laid eggs on quiet beaches.",
+        "translation": "No verão passado, tartarugas marinhas botaram ovos em praias tranquilas.",
+        "isTrue": true,
+        "explanation": "Yes! Sea turtles come to the beach to lay their eggs."
+      },
+      {
+        "statement": "We should throw plastic bags into the ocean for whales.",
+        "translation": "Nós deveríamos jogar sacolas plásticas no oceano para as baleias.",
+        "isTrue": false,
+        "explanation": "No! Plastic hurts marine animals, so we should keep beaches clean."
+      },
+      {
+        "statement": "A crab has claws and lives near the sea.",
+        "translation": "Um caranguejo tem garras e vive perto do mar.",
+        "isTrue": true,
+        "explanation": "Yes! Crabs have claws and live on beaches and in the ocean."
+      },
+      {
+        "statement": "Sharks live in dry deserts without any water.",
+        "translation": "Tubarões vivem em desertos secos sem nenhuma água.",
+        "isTrue": false,
+        "explanation": "No! Sharks live in ocean water."
+      },
+      {
+        "statement": "Divers could see colorful coral reefs under warm seas.",
+        "translation": "Mergulhadores puderam ver recifes de coral coloridos embaixo de mares quentes.",
+        "isTrue": true,
+        "explanation": "Yes! Coral reefs grow in warm, clear ocean water."
+      }
+    ],
+    "speaking": [
+      {
+        "question": "Which marine animal is your favorite?",
+        "translation": "Qual animal marinho é o seu favorito?",
+        "starter": "My favorite marine animal is...",
+        "nalaTip": "Dolphin, whale, or sea turtle? 🐬"
+      },
+      {
+        "question": "Did you ever visit an aquarium or the beach?",
+        "translation": "Você já visitou um aquário ou a praia?",
+        "starter": "Yes, I visited...",
+        "nalaTip": "Tell me what you saw there! 🐢"
+      },
+      {
+        "question": "What should people do to protect ocean animals?",
+        "translation": "O que as pessoas deveriam fazer para proteger os animais do oceano?",
+        "starter": "People should...",
+        "nalaTip": "Keep the water clean! 🌊"
+      },
+      {
+        "question": "Would you like to swim near friendly dolphins?",
+        "translation": "Você gostaria de nadar perto de golfinhos amigáveis?",
+        "starter": "I would like to...",
+        "nalaTip": "Say yes or no and why! 🐬"
+      },
+      {
+        "question": "What could we see inside a coral reef?",
+        "translation": "O que nós poderíamos ver dentro de um recife de coral?",
+        "starter": "We could see...",
+        "nalaTip": "Small fish, crabs, and sea turtles! 🪸"
+      },
+      {
+        "question": "Why are sharks important for the ocean?",
+        "translation": "Por que os tubarões são importantes para o oceano?",
+        "starter": "Sharks are important because...",
+        "nalaTip": "They keep the ocean balanced! 🦈"
+      },
+      {
+        "question": "What do whales eat in the sea?",
+        "translation": "O que as baleias comem no mar?",
+        "starter": "Whales eat...",
+        "nalaTip": "Tiny fish and krill! 🐳"
+      }
+    ]
+  },
+  "world_animals": {
+    "title": "World Wildlife",
+    "emoji": "🦁",
+    "bgImage": "linear-gradient(135deg, #3d405b 0%, #81b29a 100%)",
+    "matching": [
+      {
+        "word": "Lion",
+        "emoji": "🦁",
+        "pt": "Leão"
+      },
+      {
+        "word": "Elephant",
+        "emoji": "🐘",
+        "pt": "Elefante"
+      },
+      {
+        "word": "Giraffe",
+        "emoji": "🦒",
+        "pt": "Girafa"
+      },
+      {
+        "word": "Kangaroo",
+        "emoji": "🦘",
+        "pt": "Canguru"
+      },
+      {
+        "word": "Panda",
+        "emoji": "🐼",
+        "pt": "Panda"
+      },
+      {
+        "word": "Penguin",
+        "emoji": "🐧",
+        "pt": "Pinguim"
+      },
+      {
+        "word": "Zebra",
+        "emoji": "🦓",
+        "pt": "Zebra"
+      },
+      {
+        "word": "Koala",
+        "emoji": "🐨",
+        "pt": "Coala"
+      },
+      {
+        "word": "Camel",
+        "emoji": "🐪",
+        "pt": "Camelo"
+      },
+      {
+        "word": "Tiger",
+        "emoji": "🐯",
+        "pt": "Tigre"
+      },
+      {
+        "word": "Hippo",
+        "emoji": "🦛",
+        "pt": "Hipopótamo"
+      },
+      {
+        "word": "Polarbear",
+        "emoji": "🐻‍❄️",
+        "pt": "Urso polar"
+      }
+    ],
+    "spelling": [
+      "lion",
+      "elephant",
+      "giraffe",
+      "kangaroo",
+      "panda",
+      "penguin",
+      "zebra",
+      "koala",
+      "camel",
+      "tiger",
+      "hippo",
+      "polarbear"
+    ],
+    "garden": [
+      "lion",
+      "elephant",
+      "giraffe",
+      "kangaroo",
+      "panda",
+      "penguin",
+      "zebra",
+      "koala"
+    ],
+    "fetch": [
+      {
+        "id": "lion",
+        "name": "Lion",
+        "emoji": "🦁",
+        "correct": true
+      },
+      {
+        "id": "kangaroo",
+        "name": "Kangaroo",
+        "emoji": "🦘",
+        "correct": true
+      },
+      {
+        "id": "panda",
+        "name": "Panda",
+        "emoji": "🐼",
+        "correct": true
+      },
+      {
+        "id": "giraffe",
+        "name": "Giraffe",
+        "emoji": "🦒",
+        "correct": true
+      },
+      {
+        "id": "penguin",
+        "name": "Penguin",
+        "emoji": "🐧",
+        "correct": true
+      },
+      {
+        "id": "elephant",
+        "name": "Elephant",
+        "emoji": "🐘",
+        "correct": true
+      },
+      {
+        "id": "spoon",
+        "name": "Spoon",
+        "emoji": "🥄",
+        "correct": false
+      },
+      {
+        "id": "bicycle",
+        "name": "Bicycle",
+        "emoji": "🚲",
+        "correct": false
+      }
+    ],
+    "story": [
+      {
+        "text": "Hi Laís! Today I learned about amazing animals that do not live in Brazil's forests."
+      },
+      {
+        "text": "Oh, cool! Did you read about kangaroos and koalas from Australia?"
+      },
+      {
+        "text": "Yes! Kangaroos jump very far, and koalas sleep in eucalyptus trees."
+      },
+      {
+        "text": "In Africa, tall giraffes eat leaves from high trees, and zebras run in groups."
+      },
+      {
+        "text": "I also read that lions and elephants live on the African savanna!"
+      },
+      {
+        "text": "What about China? Giant pandas live there and eat bamboo every day."
+      },
+      {
+        "text": "Last month, I saw a video of penguins on the ice in Antarctica."
+      },
+      {
+        "text": "Penguins are funny! They do not fly, but they swim super fast."
+      },
+      {
+        "text": "Would you like to visit a wildlife park in Africa or Australia?"
+      },
+      {
+        "text": "I would love to go! We should bring binoculars so we could see them safely."
+      }
+    ],
+    "sentence": [
+      {
+        "words": [
+          "A",
+          "giraffe",
+          "has",
+          "a",
+          "very",
+          "long",
+          "neck"
+        ],
+        "translation": "Uma girafa tem um pescoço muito longo"
+      },
+      {
+        "words": [
+          "Kangaroos",
+          "live",
+          "in",
+          "Australia",
+          "and",
+          "jump",
+          "very",
+          "high"
+        ],
+        "translation": "Cangurus vivem na Austrália e pulam muito alto"
+      },
+      {
+        "words": [
+          "Last",
+          "week",
+          "we",
+          "watched",
+          "a",
+          "film",
+          "about",
+          "pandas"
+        ],
+        "translation": "Semana passada nós assistimos um filme sobre pandas"
+      },
+      {
+        "words": [
+          "You",
+          "should",
+          "protect",
+          "wild",
+          "animals",
+          "around",
+          "the",
+          "world"
+        ],
+        "translation": "Você deveria proteger os animais selvagens ao redor do mundo"
+      },
+      {
+        "words": [
+          "I",
+          "would",
+          "love",
+          "to",
+          "see",
+          "an",
+          "elephant",
+          "in",
+          "Africa"
+        ],
+        "translation": "Eu adoraria ver um elefante na África"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which country is home to wild kangaroos and koalas?",
+        "options": [
+          "Brazil",
+          "Australia",
+          "France",
+          "Canada"
+        ],
+        "correct": 1,
+        "explanation": "Kangaroos and koalas live in the wild in Australia!",
+        "nalaMsg": "G'day, mate! 🦘"
+      },
+      {
+        "question": "What does a giant panda eat almost every day?",
+        "options": [
+          "Bamboo",
+          "Fish",
+          "Pizza",
+          "Cactus"
+        ],
+        "correct": 0,
+        "explanation": "Giant pandas love to eat bamboo in China!",
+        "nalaMsg": "Bamboo snack! 🐼"
+      },
+      {
+        "question": "Which African animal has black and white stripes?",
+        "options": [
+          "A hippo",
+          "A camel",
+          "A zebra",
+          "A koala"
+        ],
+        "correct": 2,
+        "explanation": "Zebras have black and white stripes on their bodies!",
+        "nalaMsg": "Nice stripes! 🦓"
+      },
+      {
+        "question": "Where do penguins live in the wild?",
+        "options": [
+          "In the desert",
+          "In icy Antarctica",
+          "In the Amazon",
+          "Inside volcanoes"
+        ],
+        "correct": 1,
+        "explanation": "Many penguins live on the ice in cold Antarctica!",
+        "nalaMsg": "Chilly birds! 🐧"
+      },
+      {
+        "question": "Which animal carries water well and walks across hot deserts?",
+        "options": [
+          "A camel",
+          "A penguin",
+          "A polar bear",
+          "A seal"
+        ],
+        "correct": 0,
+        "explanation": "Camels live in deserts and travel long distances without water!",
+        "nalaMsg": "Desert traveler! 🐪"
+      },
+      {
+        "question": "Which animal uses a long trunk to drink water and pick up food?",
+        "options": [
+          "A tiger",
+          "A lion",
+          "An elephant",
+          "A kangaroo"
+        ],
+        "correct": 2,
+        "explanation": "Elephants use their long trunks for drinking, eating, and greeting!",
+        "nalaMsg": "Big ears and trunk! 🐘"
+      },
+      {
+        "question": "Could a wild polar bear survive in a hot tropical jungle?",
+        "options": [
+          "Yes, easily",
+          "No, it needs cold ice",
+          "Yes, with sunglasses",
+          "Only on Mondays"
+        ],
+        "correct": 1,
+        "explanation": "Polar bears have thick fur and need the cold Arctic ice.",
+        "nalaMsg": "Ice king! 🐻‍❄️"
+      }
+    ],
+    "truefalse": [
+      {
+        "statement": "Giraffes are the tallest land animals in the world.",
+        "translation": "Girafas são os animais terrestres mais altos do mundo.",
+        "isTrue": true,
+        "explanation": "Yes! Their long necks help them reach tall trees."
+      },
+      {
+        "statement": "Wild lions normally live in the forests of Brazil.",
+        "translation": "Leões selvagens normalmente vivem nas florestas do Brasil.",
+        "isTrue": false,
+        "explanation": "No! Wild lions live mainly in Africa (and a small group in India)."
+      },
+      {
+        "statement": "Last year, scientists counted wild pandas in China.",
+        "translation": "No ano passado, cientistas contaram pandas selvagens na China.",
+        "isTrue": true,
+        "explanation": "Yes! China protects giant pandas in bamboo reserves."
+      },
+      {
+        "statement": "Penguins fly across the sky like eagles.",
+        "translation": "Pinguins voam pelo céu como águias.",
+        "isTrue": false,
+        "explanation": "No! Penguins do not fly; they use their wings to swim."
+      },
+      {
+        "statement": "Koalas spend many hours sleeping in eucalyptus trees.",
+        "translation": "Coalas passam muitas horas dormindo em árvores de eucalipto.",
+        "isTrue": true,
+        "explanation": "Yes! Koalas eat eucalyptus leaves and rest a lot."
+      },
+      {
+        "statement": "A tiger has orange fur with dark stripes.",
+        "translation": "Um tigre tem pelo laranja com listras escuras.",
+        "isTrue": true,
+        "explanation": "Yes! Tigers live in Asia and have dark stripes."
+      },
+      {
+        "statement": "We should keep wild elephants in tiny bedrooms.",
+        "translation": "Nós deveríamos manter elefantes selvagens em quartos minúsculos.",
+        "isTrue": false,
+        "explanation": "No! Wild elephants need huge natural spaces."
+      }
+    ],
+    "speaking": [
+      {
+        "question": "Which animal from another country do you find most interesting?",
+        "translation": "Qual animal de outro país você acha mais interessante?",
+        "starter": "I find the... most interesting because...",
+        "nalaTip": "Panda, kangaroo, or giraffe? 🦒"
+      },
+      {
+        "question": "Would you like to go on an African safari?",
+        "translation": "Você gostaria de ir em um safári na África?",
+        "starter": "Yes, I would love to...",
+        "nalaTip": "Imagine seeing lions and elephants! 🦁"
+      },
+      {
+        "question": "What could you see if you visited Australia?",
+        "translation": "O que você poderia ver se visitasse a Austrália?",
+        "starter": "If I visited Australia, I could see...",
+        "nalaTip": "Kangaroos and koalas! 🦘"
+      },
+      {
+        "question": "How should humans protect endangered animals like pandas?",
+        "translation": "Como os humanos deveriam proteger animais ameaçados como os pandas?",
+        "starter": "Humans should...",
+        "nalaTip": "Protect their forests and stop pollution! 🌍"
+      },
+      {
+        "question": "Did you ever see any of these animals at a zoo or on TV?",
+        "translation": "Você já viu algum desses animais em um zoológico ou na TV?",
+        "starter": "Yes, I saw...",
+        "nalaTip": "Use the simple past! 📺"
+      },
+      {
+        "question": "Why does a giraffe have such a long neck?",
+        "translation": "Por que uma girafa tem um pescoço tão longo?",
+        "starter": "A giraffe has a long neck to...",
+        "nalaTip": "Reach high leaves on trees! 🌳"
+      },
+      {
+        "question": "Which cold-weather animal do you prefer: penguin or polar bear?",
+        "translation": "Qual animal de clima frio você prefere: pinguim ou urso polar?",
+        "starter": "I prefer the...",
+        "nalaTip": "Tell me why! 🐧🐻‍❄️"
+      }
+    ]
+  },
+  "space": {
+    "title": "Space & Astronomy",
+    "emoji": "🚀",
+    "bgImage": "linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%)",
+    "matching": [
+      {
+        "word": "Planet",
+        "emoji": "🪐",
+        "pt": "Planeta"
+      },
+      {
+        "word": "Rocket",
+        "emoji": "🚀",
+        "pt": "Foguete"
+      },
+      {
+        "word": "Astronaut",
+        "emoji": "👩‍🚀",
+        "pt": "Astronauta"
+      },
+      {
+        "word": "Star",
+        "emoji": "⭐",
+        "pt": "Estrela"
+      },
+      {
+        "word": "Moon",
+        "emoji": "🌙",
+        "pt": "Lua"
+      },
+      {
+        "word": "Sun",
+        "emoji": "☀️",
+        "pt": "Sol"
+      },
+      {
+        "word": "Galaxy",
+        "emoji": "🌌",
+        "pt": "Galáxia"
+      },
+      {
+        "word": "Telescope",
+        "emoji": "🔭",
+        "pt": "Telescópio"
+      },
+      {
+        "word": "Comet",
+        "emoji": "☄️",
+        "pt": "Cometa"
+      },
+      {
+        "word": "Earth",
+        "emoji": "🌍",
+        "pt": "Terra"
+      },
+      {
+        "word": "Meteor",
+        "emoji": "🌠",
+        "pt": "Meteoro"
+      },
+      {
+        "word": "Satellite",
+        "emoji": "🛰️",
+        "pt": "Satélite"
+      }
+    ],
+    "spelling": [
+      "planet",
+      "rocket",
+      "astronaut",
+      "star",
+      "moon",
+      "sun",
+      "galaxy",
+      "telescope",
+      "comet",
+      "earth",
+      "meteor",
+      "satellite"
+    ],
+    "garden": [
+      "planet",
+      "rocket",
+      "astronaut",
+      "moon",
+      "galaxy",
+      "telescope",
+      "comet",
+      "earth"
+    ],
+    "fetch": [
+      {
+        "id": "rocket",
+        "name": "Rocket",
+        "emoji": "🚀",
+        "correct": true
+      },
+      {
+        "id": "planet",
+        "name": "Planet",
+        "emoji": "🪐",
+        "correct": true
+      },
+      {
+        "id": "astronaut",
+        "name": "Astronaut",
+        "emoji": "👩‍🚀",
+        "correct": true
+      },
+      {
+        "id": "moon",
+        "name": "Moon",
+        "emoji": "🌙",
+        "correct": true
+      },
+      {
+        "id": "telescope",
+        "name": "Telescope",
+        "emoji": "🔭",
+        "correct": true
+      },
+      {
+        "id": "earth",
+        "name": "Earth",
+        "emoji": "🌍",
+        "correct": true
+      },
+      {
+        "id": "carrot",
+        "name": "Carrot",
+        "emoji": "🥕",
+        "correct": false
+      },
+      {
+        "id": "shoe",
+        "name": "Shoe",
+        "emoji": "👟",
+        "correct": false
+      }
+    ],
+    "story": [
+      {
+        "text": "Hi Laís! Last night, I looked at the sky and saw hundreds of bright stars."
+      },
+      {
+        "text": "That sounds magical, Nala! Did you use a telescope?"
+      },
+      {
+        "text": "Yes! I saw the Moon and even spotted a fast meteor."
+      },
+      {
+        "text": "Space is so interesting! Our planet Earth travels around the Sun every year."
+      },
+      {
+        "text": "In 1969, brave astronauts flew in a huge rocket and walked on the Moon!"
+      },
+      {
+        "text": "Wow! They wore special space suits so they could breathe."
+      },
+      {
+        "text": "Would you like to travel to another planet in a rocket?"
+      },
+      {
+        "text": "I would love to visit Mars or see the rings of Saturn!"
+      },
+      {
+        "text": "Before a space trip, astronauts should train hard and study science."
+      },
+      {
+        "text": "True! We could also build a cool model of the solar system for school."
+      }
+    ],
+    "sentence": [
+      {
+        "words": [
+          "The",
+          "astronaut",
+          "flew",
+          "to",
+          "the",
+          "Moon",
+          "in",
+          "a",
+          "rocket"
+        ],
+        "translation": "O astronauta voou para a Lua em um foguete"
+      },
+      {
+        "words": [
+          "Our",
+          "planet",
+          "Earth",
+          "moves",
+          "around",
+          "the",
+          "Sun"
+        ],
+        "translation": "Nosso planeta Terra se move ao redor do Sol"
+      },
+      {
+        "words": [
+          "Yesterday",
+          "we",
+          "used",
+          "a",
+          "telescope",
+          "to",
+          "see",
+          "the",
+          "stars"
+        ],
+        "translation": "Ontem nós usamos um telescópio para ver as estrelas"
+      },
+      {
+        "words": [
+          "Would",
+          "you",
+          "like",
+          "to",
+          "explore",
+          "a",
+          "distant",
+          "galaxy?"
+        ],
+        "translation": "Você gostaria de explorar uma galáxia distante?"
+      },
+      {
+        "words": [
+          "Astronauts",
+          "should",
+          "wear",
+          "space",
+          "suits",
+          "outside",
+          "the",
+          "ship"
+        ],
+        "translation": "Astronautas deveriam usar trajes espaciais fora da nave"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which tool helps us see distant stars and planets clearly?",
+        "options": [
+          "A spoon",
+          "A telescope",
+          "A pillow",
+          "A skateboard"
+        ],
+        "correct": 1,
+        "explanation": "A telescope magnifies distant objects in the night sky!",
+        "nalaMsg": "Look at the stars! 🔭"
+      },
+      {
+        "question": "What is the name of our home planet?",
+        "options": [
+          "Mars",
+          "Saturn",
+          "Earth",
+          "Venus"
+        ],
+        "correct": 2,
+        "explanation": "We live on planet Earth!",
+        "nalaMsg": "Blue planet! 🌍"
+      },
+      {
+        "question": "How did astronauts travel to the Moon in 1969?",
+        "options": [
+          "By bicycle",
+          "In a rocket",
+          "On a train",
+          "By swimming"
+        ],
+        "correct": 1,
+        "explanation": "Astronauts launched into space inside a powerful rocket!",
+        "nalaMsg": "3, 2, 1, liftoff! 🚀"
+      },
+      {
+        "question": "Which giant star sits at the center of our solar system?",
+        "options": [
+          "The Moon",
+          "The Sun",
+          "A comet",
+          "Earth"
+        ],
+        "correct": 1,
+        "explanation": "The Sun is a star that gives light and heat to Earth!",
+        "nalaMsg": "Bright and warm! ☀️"
+      },
+      {
+        "question": "What orbits around Earth and sends signals for TV and GPS?",
+        "options": [
+          "A satellite",
+          "A sandwich",
+          "A mountain",
+          "A cloud"
+        ],
+        "correct": 0,
+        "explanation": "Satellites orbit Earth and help with communication and maps!",
+        "nalaMsg": "Beep beep! 🛰️"
+      },
+      {
+        "question": "What should an astronaut wear to breathe in space?",
+        "options": [
+          "A raincoat",
+          "A space suit",
+          "Pajamas",
+          "Shorts"
+        ],
+        "correct": 1,
+        "explanation": "A space suit provides oxygen and protects the astronaut!",
+        "nalaMsg": "Space fashion! 👩‍🚀"
+      },
+      {
+        "question": "Could humans live on the Sun?",
+        "options": [
+          "Yes, in summer",
+          "No, the Sun is way too hot",
+          "Yes, with an umbrella",
+          "Only at night"
+        ],
+        "correct": 1,
+        "explanation": "The Sun is a burning star and far too hot for life.",
+        "nalaMsg": "Way too hot! 🔥"
+      }
+    ],
+    "truefalse": [
+      {
+        "statement": "Earth moves around the Sun once every year.",
+        "translation": "A Terra se move ao redor do Sol uma vez por ano.",
+        "isTrue": true,
+        "explanation": "Yes! One orbit around the Sun takes about 365 days."
+      },
+      {
+        "statement": "The Moon shines with its own fire like the Sun.",
+        "translation": "A Lua brilha com seu próprio fogo como o Sol.",
+        "isTrue": false,
+        "explanation": "No! The Moon reflects light from the Sun."
+      },
+      {
+        "statement": "Astronauts walked on the Moon in 1969.",
+        "translation": "Astronautas caminharam na Lua em 1969.",
+        "isTrue": true,
+        "explanation": "Yes! Apollo 11 landed on the Moon in 1969."
+      },
+      {
+        "statement": "A telescope helps doctors listen to your heartbeat.",
+        "translation": "Um telescópio ajuda médicos a ouvir os batimentos do seu coração.",
+        "isTrue": false,
+        "explanation": "No! A telescope is for looking at space; doctors use a stethoscope."
+      },
+      {
+        "statement": "We live inside a huge galaxy called the Milky Way.",
+        "translation": "Nós vivemos dentro de uma galáxia enorme chamada Via Láctea.",
+        "isTrue": true,
+        "explanation": "Yes! The Milky Way contains billions of stars."
+      },
+      {
+        "statement": "You should look straight at the bright Sun without protection.",
+        "translation": "Você deveria olhar diretamente para o Sol brilhante sem proteção.",
+        "isTrue": false,
+        "explanation": "No! Looking directly at the Sun hurts your eyes."
+      },
+      {
+        "statement": "Scientists could see Saturn's rings through strong telescopes.",
+        "translation": "Cientistas puderam ver os anéis de Saturno através de telescópios fortes.",
+        "isTrue": true,
+        "explanation": "Yes! Saturn's rings look amazing through a telescope."
+      }
+    ],
+    "speaking": [
+      {
+        "question": "Would you like to be an astronaut for a day?",
+        "translation": "Você gostaria de ser astronauta por um dia?",
+        "starter": "Yes, I would like to...",
+        "nalaTip": "Imagine floating in zero gravity! 👩‍🚀"
+      },
+      {
+        "question": "Which planet in our solar system do you find coolest?",
+        "translation": "Qual planeta do nosso sistema solar você acha mais legal?",
+        "starter": "I think... is the coolest because...",
+        "nalaTip": "Saturn with rings, or red Mars? 🪐"
+      },
+      {
+        "question": "What did you see the last time you looked at the night sky?",
+        "translation": "O que você viu na última vez que olhou para o céu noturno?",
+        "starter": "Last time, I saw...",
+        "nalaTip": "The Moon, bright stars, or clouds? 🌙"
+      },
+      {
+        "question": "What should you take in a spaceship on a long trip?",
+        "translation": "O que você deveria levar em uma nave espacial em uma viagem longa?",
+        "starter": "I should take...",
+        "nalaTip": "Space food, water, and a camera! 🚀"
+      },
+      {
+        "question": "What could scientists discover on other planets?",
+        "translation": "O que os cientistas poderiam descobrir em outros planetas?",
+        "starter": "Scientists could discover...",
+        "nalaTip": "Water, ice, or strange rocks! 🔭"
+      },
+      {
+        "question": "Do you like movies or books about space?",
+        "translation": "Você gosta de filmes ou livros sobre o espaço?",
+        "starter": "Yes, I like...",
+        "nalaTip": "Tell me one story you enjoyed! ⭐"
+      },
+      {
+        "question": "Why is Earth a special planet?",
+        "translation": "Por que a Terra é um planeta especial?",
+        "starter": "Earth is special because...",
+        "nalaTip": "It has air, water, and life! 🌍"
+      }
+    ]
+  },
+  "sports": {
+    "title": "Sports & Games",
+    "emoji": "⚽",
+    "bgImage": "linear-gradient(135deg, #1b4332 0%, #40916c 100%)",
+    "matching": [
+      {
+        "word": "Soccer",
+        "emoji": "⚽",
+        "pt": "Futebol"
+      },
+      {
+        "word": "Basketball",
+        "emoji": "🏀",
+        "pt": "Basquete"
+      },
+      {
+        "word": "Volleyball",
+        "emoji": "🏐",
+        "pt": "Vôlei"
+      },
+      {
+        "word": "Swimming",
+        "emoji": "🏊",
+        "pt": "Natação"
+      },
+      {
+        "word": "Tennis",
+        "emoji": "🎾",
+        "pt": "Tênis"
+      },
+      {
+        "word": "Cycling",
+        "emoji": "🚴",
+        "pt": "Ciclismo"
+      },
+      {
+        "word": "Skateboard",
+        "emoji": "🛹",
+        "pt": "Skate"
+      },
+      {
+        "word": "Medal",
+        "emoji": "🏅",
+        "pt": "Medalha"
+      },
+      {
+        "word": "Stadium",
+        "emoji": "🏟️",
+        "pt": "Estádio"
+      },
+      {
+        "word": "Team",
+        "emoji": "🤝",
+        "pt": "Time"
+      },
+      {
+        "word": "Coach",
+        "emoji": "📣",
+        "pt": "Treinador"
+      },
+      {
+        "word": "Trophy",
+        "emoji": "🏆",
+        "pt": "Troféu"
+      }
+    ],
+    "spelling": [
+      "soccer",
+      "basketball",
+      "volleyball",
+      "swimming",
+      "tennis",
+      "cycling",
+      "skateboard",
+      "medal",
+      "stadium",
+      "team",
+      "coach",
+      "trophy"
+    ],
+    "garden": [
+      "soccer",
+      "basketball",
+      "volleyball",
+      "swimming",
+      "tennis",
+      "skateboard",
+      "medal",
+      "trophy"
+    ],
+    "fetch": [
+      {
+        "id": "soccer",
+        "name": "Soccer",
+        "emoji": "⚽",
+        "correct": true
+      },
+      {
+        "id": "basketball",
+        "name": "Basketball",
+        "emoji": "🏀",
+        "correct": true
+      },
+      {
+        "id": "volleyball",
+        "name": "Volleyball",
+        "emoji": "🏐",
+        "correct": true
+      },
+      {
+        "id": "tennis",
+        "name": "Tennis",
+        "emoji": "🎾",
+        "correct": true
+      },
+      {
+        "id": "medal",
+        "name": "Medal",
+        "emoji": "🏅",
+        "correct": true
+      },
+      {
+        "id": "trophy",
+        "name": "Trophy",
+        "emoji": "🏆",
+        "correct": true
+      },
+      {
+        "id": "lamp",
+        "name": "Lamp",
+        "emoji": "💡",
+        "correct": false
+      },
+      {
+        "id": "bread",
+        "name": "Bread",
+        "emoji": "🍞",
+        "correct": false
+      }
+    ],
+    "story": [
+      {
+        "text": "Hi Laís! Yesterday, our school had a big sports day at the stadium!"
+      },
+      {
+        "text": "That sounds awesome, Nala! Which sport did you play?"
+      },
+      {
+        "text": "I played soccer with my team, and our coach gave us great tips."
+      },
+      {
+        "text": "Did your team win a medal or a trophy?"
+      },
+      {
+        "text": "Yes! We scored three goals and won a shiny silver medal."
+      },
+      {
+        "text": "I love volleyball and swimming! Last Saturday, I swam twenty laps in the pool."
+      },
+      {
+        "text": "Wow, that takes a lot of energy! You should always drink water after exercise."
+      },
+      {
+        "text": "True! Before cycling or riding a skateboard, we should also wear a helmet."
+      },
+      {
+        "text": "Would you like to play tennis with me this weekend?"
+      },
+      {
+        "text": "I would love to! We could invite our friends for a friendly match."
+      }
+    ],
+    "sentence": [
+      {
+        "words": [
+          "Yesterday",
+          "our",
+          "school",
+          "team",
+          "won",
+          "a",
+          "gold",
+          "trophy"
+        ],
+        "translation": "Ontem o time da nossa escola ganhou um troféu de ouro"
+      },
+      {
+        "words": [
+          "You",
+          "should",
+          "wear",
+          "a",
+          "helmet",
+          "on",
+          "your",
+          "skateboard"
+        ],
+        "translation": "Você deveria usar um capacete no seu skate"
+      },
+      {
+        "words": [
+          "She",
+          "plays",
+          "volleyball",
+          "with",
+          "her",
+          "friends",
+          "every",
+          "Friday"
+        ],
+        "translation": "Ela joga vôlei com as amigas dela toda sexta-feira"
+      },
+      {
+        "words": [
+          "Would",
+          "you",
+          "like",
+          "to",
+          "watch",
+          "a",
+          "basketball",
+          "game?"
+        ],
+        "translation": "Você gostaria de assistir a um jogo de basquete?"
+      },
+      {
+        "words": [
+          "We",
+          "could",
+          "practice",
+          "swimming",
+          "at",
+          "the",
+          "club",
+          "today"
+        ],
+        "translation": "Nós poderíamos praticar natação no clube hoje"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "In which sport do players throw an orange ball through a high hoop?",
+        "options": [
+          "Soccer",
+          "Basketball",
+          "Swimming",
+          "Cycling"
+        ],
+        "correct": 1,
+        "explanation": "In basketball, players score points by shooting the ball through a hoop!",
+        "nalaMsg": "Swish! 🏀"
+      },
+      {
+        "question": "What should you wear on your head when you ride a bike or skateboard?",
+        "options": [
+          "A helmet",
+          "A scarf",
+          "Slippers",
+          "Sunglasses only"
+        ],
+        "correct": 0,
+        "explanation": "A helmet protects your head while cycling or skateboarding!",
+        "nalaMsg": "Safety first! 🛹"
+      },
+      {
+        "question": "Who teaches and guides a sports team during practice?",
+        "options": [
+          "A baker",
+          "A coach",
+          "A pilot",
+          "A dentist"
+        ],
+        "correct": 1,
+        "explanation": "A coach trains the players and helps the team improve!",
+        "nalaMsg": "Great teamwork! 📣"
+      },
+      {
+        "question": "What do athletes receive when they win first place in a race?",
+        "options": [
+          "A gold medal",
+          "A homework sheet",
+          "A pillow",
+          "A raincloud"
+        ],
+        "correct": 0,
+        "explanation": "First-place winners receive a gold medal or a trophy!",
+        "nalaMsg": "Champion! 🏅"
+      },
+      {
+        "question": "Last week, Pedro hit a small yellow ball with a racket over a net. What did he play?",
+        "options": [
+          "Tennis",
+          "Swimming",
+          "Cycling",
+          "Chess"
+        ],
+        "correct": 0,
+        "explanation": "Tennis uses rackets, a net, and a yellow ball!",
+        "nalaMsg": "Nice serve! 🎾"
+      },
+      {
+        "question": "Where do thousands of fans watch big soccer matches?",
+        "options": [
+          "In a fridge",
+          "In a stadium",
+          "Inside a closet",
+          "Under a bed"
+        ],
+        "correct": 1,
+        "explanation": "Big soccer matches happen in a stadium!",
+        "nalaMsg": "Goal! 🏟️"
+      },
+      {
+        "question": "Could you play volleyball without a ball?",
+        "options": [
+          "Yes, with a stone",
+          "No, you need a volleyball",
+          "Yes, with a book",
+          "Only in the dark"
+        ],
+        "correct": 1,
+        "explanation": "You need a ball to pass and hit over the net in volleyball.",
+        "nalaMsg": "Pass the ball! 🏐"
+      }
+    ],
+    "truefalse": [
+      {
+        "statement": "In soccer, players kick the ball with their feet.",
+        "translation": "No futebol, os jogadores chutam a bola com os pés.",
+        "isTrue": true,
+        "explanation": "Yes! Field players use their feet, head, and chest—not their hands."
+      },
+      {
+        "statement": "You need ice skates to practice swimming in a pool.",
+        "translation": "Você precisa de patins de gelo para praticar natação em uma piscina.",
+        "isTrue": false,
+        "explanation": "No! You wear a swimsuit and goggles to swim."
+      },
+      {
+        "statement": "Last Olympics, athletes from many countries won medals.",
+        "translation": "Nas últimas Olimpíadas, atletas de muitos países ganharam medalhas.",
+        "isTrue": true,
+        "explanation": "Yes! Athletes compete for gold, silver, and bronze medals."
+      },
+      {
+        "statement": "A good player should respect the team and the rules.",
+        "translation": "Um bom jogador deveria respeitar o time e as regras.",
+        "isTrue": true,
+        "explanation": "Yes! Fair play and respect make sports fun."
+      },
+      {
+        "statement": "Basketball players kick the ball into a soccer goal.",
+        "translation": "Jogadores de basquete chutam a bola em um gol de futebol.",
+        "isTrue": false,
+        "explanation": "No! Basketball players bounce and throw the ball with their hands."
+      },
+      {
+        "statement": "Cycling means riding a bicycle.",
+        "translation": "Ciclismo significa andar de bicicleta.",
+        "isTrue": true,
+        "explanation": "Yes! People cycle for sport, exercise, and transport."
+      },
+      {
+        "statement": "A coach works alone without any players or team.",
+        "translation": "Um treinador trabalha sozinho sem nenhum jogador ou time.",
+        "isTrue": false,
+        "explanation": "No! A coach works directly with players and teams."
+      }
+    ],
+    "speaking": [
+      {
+        "question": "What sport do you like to play or watch?",
+        "translation": "Qual esporte você gosta de praticar ou assistir?",
+        "starter": "I like to...",
+        "nalaTip": "Volleyball, swimming, or soccer? ⚽"
+      },
+      {
+        "question": "What physical activity did you do last week?",
+        "translation": "Qual atividade física você fez na semana passada?",
+        "starter": "Last week, I...",
+        "nalaTip": "Use the simple past: ran, swam, played! 🏊"
+      },
+      {
+        "question": "Would you prefer to play in a team or alone?",
+        "translation": "Você preferiria jogar em um time ou sozinha?",
+        "starter": "I would prefer to...",
+        "nalaTip": "Think about teamwork vs. individual sports! 🤝"
+      },
+      {
+        "question": "What should someone do before a big game?",
+        "translation": "O que alguém deveria fazer antes de um grande jogo?",
+        "starter": "Before a game, someone should...",
+        "nalaTip": "Stretch, rest, and drink water! 💧"
+      },
+      {
+        "question": "Which Olympic sport could you try one day?",
+        "translation": "Qual esporte olímpico você poderia tentar um dia?",
+        "starter": "I could try...",
+        "nalaTip": "Gymnastics, tennis, or cycling? 🏅"
+      },
+      {
+        "question": "Do you have a favorite athlete or team?",
+        "translation": "Você tem um atleta ou time favorito?",
+        "starter": "My favorite... is...",
+        "nalaTip": "Share who inspires you! 🏆"
+      },
+      {
+        "question": "Why is exercise good for our body?",
+        "translation": "Por que o exercício é bom para o nosso corpo?",
+        "starter": "Exercise is good because...",
+        "nalaTip": "It keeps us strong and happy! 💪"
+      }
+    ]
+  },
+  "music": {
+    "title": "Music & Instruments",
+    "emoji": "🎵",
+    "bgImage": "linear-gradient(135deg, #4a154b 0%, #9d4edd 100%)",
+    "matching": [
+      {
+        "word": "Guitar",
+        "emoji": "🎸",
+        "pt": "Violão / Guitarra"
+      },
+      {
+        "word": "Piano",
+        "emoji": "🎹",
+        "pt": "Piano"
+      },
+      {
+        "word": "Drums",
+        "emoji": "🥁",
+        "pt": "Bateria / Tambor"
+      },
+      {
+        "word": "Violin",
+        "emoji": "🎻",
+        "pt": "Violino"
+      },
+      {
+        "word": "Trumpet",
+        "emoji": "🎺",
+        "pt": "Trompete"
+      },
+      {
+        "word": "Microphone",
+        "emoji": "🎤",
+        "pt": "Microfone"
+      },
+      {
+        "word": "Headphones",
+        "emoji": "🎧",
+        "pt": "Fones de ouvido"
+      },
+      {
+        "word": "Singer",
+        "emoji": "🧑‍🎤",
+        "pt": "Cantor(a)"
+      },
+      {
+        "word": "Concert",
+        "emoji": "🎶",
+        "pt": "Show / Concerto"
+      },
+      {
+        "word": "Melody",
+        "emoji": "🎵",
+        "pt": "Melodia"
+      },
+      {
+        "word": "Band",
+        "emoji": "🎼",
+        "pt": "Banda"
+      },
+      {
+        "word": "Radio",
+        "emoji": "📻",
+        "pt": "Rádio"
+      }
+    ],
+    "spelling": [
+      "guitar",
+      "piano",
+      "drums",
+      "violin",
+      "trumpet",
+      "microphone",
+      "headphones",
+      "singer",
+      "concert",
+      "melody",
+      "band",
+      "radio"
+    ],
+    "garden": [
+      "guitar",
+      "piano",
+      "drums",
+      "violin",
+      "microphone",
+      "headphones",
+      "singer",
+      "concert"
+    ],
+    "fetch": [
+      {
+        "id": "guitar",
+        "name": "Guitar",
+        "emoji": "🎸",
+        "correct": true
+      },
+      {
+        "id": "piano",
+        "name": "Piano",
+        "emoji": "🎹",
+        "correct": true
+      },
+      {
+        "id": "drums",
+        "name": "Drums",
+        "emoji": "🥁",
+        "correct": true
+      },
+      {
+        "id": "microphone",
+        "name": "Microphone",
+        "emoji": "🎤",
+        "correct": true
+      },
+      {
+        "id": "headphones",
+        "name": "Headphones",
+        "emoji": "🎧",
+        "correct": true
+      },
+      {
+        "id": "violin",
+        "name": "Violin",
+        "emoji": "🎻",
+        "correct": true
+      },
+      {
+        "id": "toothbrush",
+        "name": "Toothbrush",
+        "emoji": "🪥",
+        "correct": false
+      },
+      {
+        "id": "window",
+        "name": "Window",
+        "emoji": "🪟",
+        "correct": false
+      }
+    ],
+    "story": [
+      {
+        "text": "Hi Laís! Yesterday, I listened to a wonderful song on the radio."
+      },
+      {
+        "text": "Nice, Nala! Did the song have a catchy melody?"
+      },
+      {
+        "text": "Yes! A girl played the piano while a boy played the acoustic guitar."
+      },
+      {
+        "text": "I love music! Last month, I watched a live concert with my family."
+      },
+      {
+        "text": "Wow! Did the singer use a bright microphone on stage?"
+      },
+      {
+        "text": "She did! And the band also had loud drums and a shiny trumpet."
+      },
+      {
+        "text": "When I study, I put on my headphones so I do not bother anyone."
+      },
+      {
+        "text": "You should always keep the volume at a safe level for your ears!"
+      },
+      {
+        "text": "Good tip! Would you like to learn an instrument like the violin or piano?"
+      },
+      {
+        "text": "I would love to play the piano! We could form a cool band together."
+      }
+    ],
+    "sentence": [
+      {
+        "words": [
+          "Last",
+          "night",
+          "the",
+          "band",
+          "played",
+          "a",
+          "happy",
+          "melody"
+        ],
+        "translation": "Ontem à noite a banda tocou uma melodia alegre"
+      },
+      {
+        "words": [
+          "She",
+          "uses",
+          "headphones",
+          "when",
+          "she",
+          "listens",
+          "to",
+          "music"
+        ],
+        "translation": "Ela usa fones de ouvido quando ouve música"
+      },
+      {
+        "words": [
+          "You",
+          "should",
+          "practice",
+          "the",
+          "piano",
+          "for",
+          "twenty",
+          "minutes"
+        ],
+        "translation": "Você deveria praticar piano por vinte minutos"
+      },
+      {
+        "words": [
+          "Would",
+          "you",
+          "like",
+          "to",
+          "sing",
+          "into",
+          "the",
+          "microphone?"
+        ],
+        "translation": "Você gostaria de cantar no microfone?"
+      },
+      {
+        "words": [
+          "We",
+          "could",
+          "go",
+          "to",
+          "a",
+          "pop",
+          "concert",
+          "together"
+        ],
+        "translation": "Nós poderíamos ir a um show pop juntos"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which instrument has black and white keys?",
+        "options": [
+          "The drums",
+          "The piano",
+          "The trumpet",
+          "The guitar"
+        ],
+        "correct": 1,
+        "explanation": "A piano has black and white keys that you press with your fingers!",
+        "nalaMsg": "Sweet notes! 🎹"
+      },
+      {
+        "question": "What do you put over your ears to listen to music privately?",
+        "options": [
+          "Headphones",
+          "A trumpet",
+          "Drums",
+          "A violin"
+        ],
+        "correct": 0,
+        "explanation": "Headphones let you listen to music privately!",
+        "nalaMsg": "Enjoy the beat! 🎧"
+      },
+      {
+        "question": "Yesterday, the singer held a device to make her voice louder. What was it?",
+        "options": [
+          "A guitar",
+          "A microphone",
+          "A radio",
+          "A piano"
+        ],
+        "correct": 1,
+        "explanation": "A microphone amplifies a singer's voice on stage!",
+        "nalaMsg": "Sing loud! 🎤"
+      },
+      {
+        "question": "Which instrument do you hit with drumsticks to keep the rhythm?",
+        "options": [
+          "The violin",
+          "The flute",
+          "The drums",
+          "The piano"
+        ],
+        "correct": 2,
+        "explanation": "Drummers hit the drums with drumsticks to keep the beat!",
+        "nalaMsg": "Boom, clap! 🥁"
+      },
+      {
+        "question": "What do we call a group of musicians who play songs together?",
+        "options": [
+          "A band",
+          "A helmet",
+          "A stadium",
+          "A rainbow"
+        ],
+        "correct": 0,
+        "explanation": "Musicians who perform together form a band!",
+        "nalaMsg": "Rock on! 🎼"
+      },
+      {
+        "question": "What should you do with the volume on your headphones?",
+        "options": [
+          "Turn it to maximum",
+          "Keep it at a safe level",
+          "Break the button",
+          "Throw them away"
+        ],
+        "correct": 1,
+        "explanation": "Safe volume protects your hearing!",
+        "nalaMsg": "Protect your ears! 👂"
+      },
+      {
+        "question": "Could a guitar make music without strings?",
+        "options": [
+          "Yes, with water",
+          "No, it needs strings",
+          "Yes, with sand",
+          "Only in winter"
+        ],
+        "correct": 1,
+        "explanation": "A guitar needs strings that vibrate to make sound.",
+        "nalaMsg": "Strum the strings! 🎸"
+      }
+    ],
+    "truefalse": [
+      {
+        "statement": "A guitar usually has strings that you play with your fingers.",
+        "translation": "Um violão geralmente tem cordas que você toca com os dedos.",
+        "isTrue": true,
+        "explanation": "Yes! Most guitars have six strings."
+      },
+      {
+        "statement": "You blow air into a piano to make music.",
+        "translation": "Você assopra ar dentro de um piano para fazer música.",
+        "isTrue": false,
+        "explanation": "No! You press keys on a piano; you blow into a trumpet or flute."
+      },
+      {
+        "statement": "Last weekend, many fans watched a concert at the arena.",
+        "translation": "No fim de semana passado, muitos fãs assistiram a um show na arena.",
+        "isTrue": true,
+        "explanation": "Yes! Concerts are live music shows."
+      },
+      {
+        "statement": "A violin is smaller than a giant grand piano.",
+        "translation": "Um violino é menor que um piano de cauda gigante.",
+        "isTrue": true,
+        "explanation": "Yes! You hold a violin under your chin."
+      },
+      {
+        "statement": "We should shout loudly during a quiet classical concert.",
+        "translation": "Nós deveríamos gritar alto durante um concerto clássico silencioso.",
+        "isTrue": false,
+        "explanation": "No! People listen quietly during classical concerts."
+      },
+      {
+        "statement": "A singer uses a microphone on stage so the audience hears clearly.",
+        "translation": "Um cantor usa um microfone no palco para que a plateia ouça claramente.",
+        "isTrue": true,
+        "explanation": "Yes! Microphones make voices louder."
+      },
+      {
+        "statement": "Drums have keys like a computer keyboard.",
+        "translation": "Baterias têm teclas como um teclado de computador.",
+        "isTrue": false,
+        "explanation": "No! Drums have round heads that you hit with sticks."
+      }
+    ],
+    "speaking": [
+      {
+        "question": "What kind of music do you like to listen to?",
+        "translation": "Que tipo de música você gosta de ouvir?",
+        "starter": "I like to listen to...",
+        "nalaTip": "Pop, rock, or MPB? 🎵"
+      },
+      {
+        "question": "What song did you listen to yesterday?",
+        "translation": "Qual música você ouviu ontem?",
+        "starter": "Yesterday, I listened to...",
+        "nalaTip": "Tell me the song or the singer! 🎧"
+      },
+      {
+        "question": "Which musical instrument would you like to learn?",
+        "translation": "Qual instrumento musical você gostaria de aprender?",
+        "starter": "I would like to learn...",
+        "nalaTip": "Guitar, piano, or drums? 🎸"
+      },
+      {
+        "question": "Who is your favorite singer or band?",
+        "translation": "Quem é o seu cantor, cantora ou banda favorita?",
+        "starter": "My favorite singer/band is...",
+        "nalaTip": "Tell me why you like their songs! 🎤"
+      },
+      {
+        "question": "What should a good band practice before a concert?",
+        "translation": "O que uma boa banda deveria praticar antes de um show?",
+        "starter": "A good band should practice...",
+        "nalaTip": "Their songs, rhythm, and teamwork! 🎼"
+      },
+      {
+        "question": "Could you sing or play a song for your friends?",
+        "translation": "Você poderia cantar ou tocar uma música para suas amigas?",
+        "starter": "I could...",
+        "nalaTip": "Be brave and have fun! 🎶"
+      },
+      {
+        "question": "How does music make you feel?",
+        "translation": "Como a música faz você se sentir?",
+        "starter": "Music makes me feel...",
+        "nalaTip": "Happy, calm, or excited? 😊"
+      }
+    ]
   }
 };
 
